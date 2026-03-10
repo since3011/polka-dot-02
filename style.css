@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: #B9E9FF;
+}
+
+.dot {
+  position: absolute;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#audio-control {
+  position: fixed;
+  top: 30px;
+  right: 30px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.4);
+  color: #000000;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+  outline: none;
+}
+
+#audio-control:hover {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+#audio-control.active {
+  background: #ffffff;
+  color: #000000;
+}
+
+
+
